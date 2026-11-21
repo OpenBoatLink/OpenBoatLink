@@ -23,6 +23,7 @@ World Sailing recognises such systems as Augmented Race Management Systems (ARMS
 - **Umpiring:** positions, headings and turn rates in real time to support on-water umpire decisions; overlaps when a boat reaches the zone of a mark; penalty and exoneration signals to the boats concerned.
 - **AI umpiring:** automated rule checks (overlap, mark room, right of way) based on high-rate tracking data.
 - **Safety check-in/check-out:** automated presence control before, during and after racing; distress signalling (capsize, man overboard); geofencing.
+- **Official and support boats:** positions of race committee, jury, safety and coach boats for the race officer, for example to send the nearest safety boat or to keep coach boats clear of the boats racing.
 - **Coaching and telemetry:** wind, heel and trim, rig loads and other sensor data, live on the water and recorded for debriefing and performance analysis.
 - **Race mark monitoring and management:** position, drift, wind data and battery state of anchored and robotic marks.
 - **RTK correction broadcast:** GNSS correction data for centimetre-level positioning of competitor boats and marks, improving all ARMS position data: start and finish lines, OCS identification and mark roundings.

@@ -58,7 +58,7 @@ Sub-GHz signals propagate much better over water: lower path loss, better diffra
 
 ## Why not LoRa for all traffic?
 
-Airtime. A LoRa tracking packet takes 67 ms, an HB packet 0.8 ms, so 150 boats reporting every second do not fit, and frequent transmissions conflict with duty-cycle limits. GFSK at 300 kbit/s gives up range for about 80 times the capacity. LoRa is used where range counts more than rate: one packet per boat every 10 to 45 s, which also carries five recent track points, and commands to distant marks (see LoRa tracking).
+Airtime. A LoRa tracking packet takes 67 ms, an HB packet 0.8 ms, so 150 boats reporting every second do not fit, and frequent transmissions conflict with duty-cycle limits. GFSK at 300 kbit/s gives up range for about 80 times the capacity. LoRa is used where range counts more than rate: one packet per boat every 10 to 90 s, which also carries five recent track points, and commands to distant marks (see LoRa tracking).
 
 ## Why slotted random access, and not TDMA?
 
@@ -70,6 +70,6 @@ With moving nodes a mesh cannot guarantee coverage, and it adds overhead and com
 
 ---
 
-← [System overview](03-system-overview.md) &nbsp;·&nbsp; [References](references.md) →
+← [Coding methods](06-coding-methods.md) &nbsp;·&nbsp; [Intellectual property](intellectual-property.md) →
 
 Chapters named after "see" that are not listed in the [contents](README.md) are not published here yet.
