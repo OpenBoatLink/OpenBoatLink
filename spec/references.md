@@ -4,7 +4,7 @@
 
 # References
 
-`v0.7` &nbsp; `2026-11-17` &nbsp; `CC BY 4.0` &nbsp; <img src="../brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
+`v0.7` &nbsp; `2026-11-21` &nbsp; `CC BY 4.0` &nbsp; <img src="../brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
 
 > **In short.** Standards, protocols and documents this specification builds on or refers to.
 
@@ -24,6 +24,8 @@
 - US Code of Federal Regulations, 47 CFR §15.247: Operation within the bands 902-928 MHz, 2400-2483.5 MHz and 5725-5850 MHz.
 - Semtech: SX1261/2 Data Sheet (LoRa modem, packet format and time on air).
 - N. Meratnia, R. A. de By: Spatiotemporal Compression Techniques for Moving Point Objects (TD-TR), EDBT 2004.
+- C.-H. Liao, G. Zhu, D. Kuwabara, M. Suzuki, H. Morikawa: Multi-Hop LoRa Networks Enabled by Concurrent Transmission, IEEE Access, vol. 5, 2017.
+- P. Tian, X. Ma, C. A. Boano, Y. Liu, F. Yang, X. Tian, D. Li, J. Wei: ChirpBox: An Infrastructure-Less LoRa Testbed, EWSN 2021.
 - RTCM Standard 10403: Differential GNSS Services, Version 3.
 - NOAA NCEI and BGS: World Magnetic Model (WMM), current edition.
 - World Sailing: The Racing Rules of Sailing 2025-2028.
@@ -31,4 +33,4 @@
 
 ---
 
-← [FAQ](faq.md) &nbsp;·&nbsp; [Contents](README.md) →
+← [Intellectual property](intellectual-property.md) &nbsp;·&nbsp; [Contents](README.md) →

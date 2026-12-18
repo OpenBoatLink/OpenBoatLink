@@ -2,7 +2,7 @@
 
 **OpenBoatLink (OBL)** is an open radio protocol for boats. One radio link carries live tracking, electronic starts, umpiring support, coaching data and safety functions, and devices from different manufacturers work together.
 
-`v0.7` &nbsp; `2026-11-17` &nbsp; `CC BY 4.0` &nbsp; <img src="brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
+`v0.7` &nbsp; `2026-12-16` &nbsp; `CC BY 4.0` &nbsp; <img src="brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
 
 ## At a glance
 
