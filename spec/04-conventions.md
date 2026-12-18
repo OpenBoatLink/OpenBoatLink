@@ -4,7 +4,7 @@
 
 # Conventions
 
-`v0.7` &nbsp; `2026-11-21` &nbsp; `CC BY 4.0` &nbsp; <img src="../brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
+`v0.7` &nbsp; `2026-12-16` &nbsp; `CC BY 4.0` &nbsp; <img src="../brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
 
 > **In short.** This page sets the terms and notation used in all other chapters: the words shall, should and may, node and device, directions, bit and byte order and the coordinate format. It ends with what OBL is not meant for.
 
@@ -34,9 +34,13 @@ Field positions in tables are bit offsets from the start of the block (header or
 
 WGS-84 is used throughout. Latitude and longitude are signed integers in units of 1E-7 degrees (raw format), north and east positive. One raw unit is about 1.11 cm at the equator. Messages carry no altitude. If a later version adds it, altitude is the height above the WGS-84 ellipsoid, in metres.
 
+## Text and library
+
+All OBL devices run the official library (see Reference library). This document says what the library does and why; it does not repeat every detail. Where the released library and this text disagree, the library takes precedence, and the text is corrected.
+
 ## Code fragments
 
-C and Python fragments are informative for now. They show the algorithms but are not production code; implementations need error handling and defensive coding. Part of them will become mandatory with the official library (see Conformance disclosure).
+C and Python fragments are informative. They show the algorithms and are not production code.
 
 ## Limitations
 

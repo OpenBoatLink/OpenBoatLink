@@ -44,7 +44,7 @@ Boat devices are not configured for a regatta or a course. They take all setting
 - **Channel load**, measured in the occupancy map: sets reporting rate and deviation threshold.
 - **Event settings**, broadcast by the organizer's infrastructure (race management message, subtype 5): event identifier, authentication and encryption mode, HB channel set, rate limits and course area geofences; LoRa tracking settings follow in subtype 7, and display settings (what devices may show their crews) in subtype 12. Course areas do not overlap; a device selects its course area by position.
 
-Without infrastructure in range, a device uses defaults. Only the organizer's equipment (committee boats, marks, relays, gateways) is configured. The one exception on boats is the boat class: a device may be set semi-permanently to the class of its boat. It sends the class in its information message and ignores race management messages for other classes.
+A device keeps the settings it received for 12 h; without settings it uses defaults. Only the organizer's equipment (committee boats, marks, relays, gateways) is configured. The one exception on boats is the boat class: a device may be set semi-permanently to the class of its boat. It sends the class in its information message and ignores race management messages for other classes.
 
 ---
 
