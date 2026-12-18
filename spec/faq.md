@@ -4,7 +4,7 @@
 
 # FAQ
 
-`v0.7` &nbsp; `2026-11-17` &nbsp; `CC BY 4.0` &nbsp; <img src="../brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
+`v0.7` &nbsp; `2026-12-16` &nbsp; `CC BY 4.0` &nbsp; <img src="../brand/img/tag-draft.svg" alt="Draft" height="20" align="absmiddle">
 
 > **In short.** Short answers to common questions: cost and hardware, licence, range, AIS or mobile network trackers, the racing rules, encryption, and the radio design (band, LoRa, TDMA, mesh).
 
@@ -14,7 +14,7 @@ It depends on the tier, mainly through the GNSS receiver and antenna. A standalo
 
 ## Can I use Meshtastic or other LoRa hardware?
 
-Yes, for some nodes. Many boards sold with Meshtastic firmware have the right radio chip (Semtech SX1262) and a GNSS receiver. With OBL firmware instead of Meshtastic they work as relay nodes, receive-only gateway nodes, and as tier 3 boat nodes at events without authentication. A LoRaWAN gateway receives the OBL LoRa tracking packets with the software it is sold with, set to the OBL channels; only its output has to be converted. Appendix F lists suitable products; none has been tested with OBL yet. OBL and Meshtastic devices do not talk to each other: they share the radio chip, not the protocol.
+Yes, for some nodes. Many boards sold with Meshtastic firmware have the right radio chip (Semtech SX1262) and a GNSS receiver. With OBL firmware instead of Meshtastic they work as relay nodes, receive-only gateway nodes, and as tier 3 boat nodes at events without authentication. A LoRaWAN gateway receives the OBL LoRa tracking packets with the software it is sold with, set to the OBL channel; only its output has to be converted. Appendix F lists suitable products; none has been tested with OBL yet. OBL and Meshtastic devices do not talk to each other: they share the radio chip, not the protocol.
 
 ## Do I need a radio licence or registration?
 
@@ -28,11 +28,10 @@ It depends mostly on the height of the antennas: close to the water, the signal 
 | --- | --- | --- |
 | Boat to boat | HB | 150-380 m |
 | Boat to committee boat (antenna 3 m) | HB | 0.6-1.1 km |
-| Committee boat to boat | LR | 1.4-2.2 km |
-| Boat to committee or gateway boat (antenna 3 m) | LoRa | 2.3-3.5 km |
-| Committee boat (antenna 3 m) and mark (antenna 1 m), both ways | LoRa | 5-6 km |
-| Boat to shore gateway (antenna 10 m) | LoRa | 4-6 km |
-| Boat to gateway on a hill (300 m) | LoRa | 20-35 km |
+| Boat and committee or gateway boat (antenna 3 m), both ways | LoRa | 1.9-2.9 km |
+| Committee boat (antenna 3 m) and mark (antenna 1 m), both ways | LoRa | 4-5 km |
+| Boat to shore gateway (antenna 10 m) | LoRa | 3.5-5 km |
+| Boat to gateway on a hill (300 m) | LoRa | 17-29 km |
 
 Marks can lie 5 km or more from the committee boat. Beyond direct range, a LoRa relay forwards mark commands and their answers. A higher antenna on the boat, relay nodes and gateway boats also extend the other ranges (see Antenna and installation, Relaying, LoRa tracking).
 
@@ -50,7 +49,7 @@ Yes, if the sailing instructions change the rules concerned, as events using an 
 
 ## Is OBL encrypted?
 
-Optionally. All critical data is authenticated: race management, RTK and, where the event requires it, tracking messages carry MACs that every receiver, including other boats, can verify (see Authentication). An event can also encrypt the tracking and telemetry of boats, so that boats cannot use each other's live data while racing. The race committee, umpires and authorized gateways read it live; the organizer publishes the keys after racing, so all data becomes public (see Encryption). Encryption also lets the organizer or a class control who distributes live tracking data. The no_track flag covers privacy outside competition.
+Optionally. All critical data is authenticated: race management, corrections and, where the event requires it, tracking messages carry MACs that every receiver, including other boats, can verify (see Authentication). An event can also encrypt the tracking and telemetry of boats, so that boats cannot use each other's live data while racing. The race committee, umpires and authorized gateways read it live; the organizer publishes the keys after racing, so all data becomes public (see Encryption). Encryption also lets the organizer or a class control who distributes live tracking data. The no_track flag covers privacy outside competition.
 
 ## Why 868/915 MHz and not 2.4 GHz?
 
@@ -58,11 +57,11 @@ Sub-GHz signals propagate much better over water: lower path loss, better diffra
 
 ## Why not LoRa for all traffic?
 
-Airtime. A LoRa tracking packet takes 67 ms, an HB packet 0.8 ms, so 150 boats reporting every second do not fit, and frequent transmissions conflict with duty-cycle limits. GFSK at 300 kbit/s gives up range for about 80 times the capacity. LoRa is used where range counts more than rate: one packet per boat every 10 to 90 s, which also carries five recent track points, and commands to distant marks (see LoRa tracking).
+Airtime. A LoRa tracking packet takes 33 ms, an HB packet 0.8 ms, so 150 boats reporting every second do not fit, and frequent transmissions conflict with duty-cycle limits. GFSK at 300 kbit/s gives up range for about 40 times the capacity. LoRa is used where range counts more than rate: one packet per boat every 10 to 90 s, which also carries five recent track points, and commands to distant marks (see LoRa tracking).
 
 ## Why slotted random access, and not TDMA?
 
-It is simple, needs no registration or slot assignment for competitors, degrades gracefully under overload and is easy to make interoperable. The slot grid, based on the GNSS timing every device has, roughly doubles the throughput compared to unslotted ALOHA, and the occupancy map avoids most remaining conflicts. Infrastructure that needs deterministic access (RTK, race management) has scheduled slots.
+It is simple, needs no registration or slot assignment for competitors, degrades gracefully under overload and is easy to make interoperable. The slot grid, based on the GNSS timing every device has, roughly doubles the throughput compared to unslotted ALOHA, and the occupancy map avoids most remaining conflicts. Infrastructure that needs deterministic access (corrections, race management) has scheduled slots.
 
 ## Why no mesh?
 

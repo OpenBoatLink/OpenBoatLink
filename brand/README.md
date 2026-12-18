@@ -4,7 +4,7 @@
 
 # OBL Corporate Identity
 
-Version 1.5, 2026-11-17. Logos in `logo/`, images of this document in `img/`.
+Version 1.6, 2026-12-16. Logos in `logo/`, images of this document in `img/`.
 
 ## Principle
 
@@ -126,8 +126,8 @@ Slides: names 14 pt bold, labels 12 pt, captions not below 10 pt.
 
 - Flat side-view silhouettes in OBL Blue. No outlines, no shading, no gradients. Each object on a short waterline in line-strong.
 - Each physical object has exactly one orange part: race committee flag, boat hull, RIB hull, mark (pyramid), gateway unit. Sails, cabins, masts, consoles stay blue. Abstract symbols (internet cloud) blue only.
-- Boat: hull, mainsail, jib only, so it reads as dinghy or yacht. Mark: pyramid. RIB: hull, console, outboard. Shore gateway: pole with antenna (radome) and unit on a hatched ground line. Internet: cloud.
-- Radio links: blue, 1.75 pt, arrowheads show direction. The pattern shows the radio mode: HB (high bandwidth) fine round dots, LR (long range) dashes, LoRa long dashes; the longer the mark, the slower the mode and the longer its range. Add a legend. Wired links (internet) solid, routed at right angles, never in line with an antenna.
+- Boat: hull, mainsail, jib only, so it reads as dinghy or yacht. Mark: pyramid. RIB: hull, console, outboard. Gateway: pole with antenna (radome) and unit on a hatched ground line. Internet: cloud.
+- Radio links: blue, 1.75 pt, arrowheads show direction. The pattern shows the radio mode: HB (high bandwidth) fine round dots, LoRa long dashes; the longer the mark, the slower the mode and the longer its range. Add a legend. Wired links (internet) solid, routed at right angles, never in line with an antenna.
 - Two-way links in different radio modes: two parallel lines, one per direction.
 - Names 14 pt bold ink; link labels 12 pt ink-muted. Two-way links with different content: label each direction with → and ←.
 - No decorative patterns such as slot grids or bit patterns: they read as Morse code.
@@ -169,6 +169,7 @@ All SVGs are outlined; no font needed to display them.
 
 ## Change log
 
+- 1.6: two radio modes (HB, LoRa); LR pattern removed; shore gateway renamed gateway.
 - 1.5: one line pattern per radio mode (HB, LR, LoRa); overview picture as SVG.
 - 1.4: moved to GitHub (`brand/`); section "On GitHub"; file locations updated.
 - 1.3: code licence Apache 2.0 instead of MIT.

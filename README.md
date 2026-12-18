@@ -6,7 +6,7 @@
 
 ## At a glance
 
-<p><img src="brand/img/overview.svg" alt="Race committee, mark, boats, coach boat and shore gateway, linked by radio. Line styles show the radio mode: HB, LR or LoRa" width="100%"></p>
+<p><img src="brand/img/overview.svg" alt="Race committee, mark, boats, coach boat and gateway, linked by radio. Line styles show the radio mode: HB or LoRa" width="100%"></p>
 
 What each part sends, and in which mode: [System overview](spec/03-system-overview.md#components).
 
